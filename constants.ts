@@ -13,7 +13,11 @@ export const TREE_CONFIG: TreeConfig = {
 // If you want to ship static photos, list filenames here from `public/static/photos`.
 // Example: export const STATIC_PHOTO_FILES: string[] = ['photo-1.jpg', 'photo-2.png']
 // Leave empty to allow user uploads at runtime.
-export const STATIC_PHOTO_FILES: string[] = [];
+export const STATIC_PHOTO_FILES: string[] = [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+];
 
 export const COLORS = {
   background: '#050810',
