@@ -41,17 +41,17 @@ const UI: React.FC = () => {
         clearPhotos: "清空照片",
       }
     : {
-        title: "MERRY CHRISTMAS",
-        subtitleLine1: "Enable camera, open or move your hand to",
-        subtitleLine2: "unlock the magic",
-        enableCamera: "ENABLE CAMERA",
-        uploadPhotos: "Upload Photos",
-        staticPhotos: "Static Photos",
-        startJourney: "Start Journey",
-        exitRide: "Exit Ride",
-        wishPlaceholder: "Make a wish...",
-        send: "SEND",
-        clearPhotos: "Clear photos",
+        title: "CHÚC MỪNG DÁNG XINH EM CÚN",
+        subtitleLine1: "Em xòe tay rồi nắm lại để",
+        subtitleLine2: "zoom ra vào cái cây nhó",
+        enableCamera: "Bật camera",
+        uploadPhotos: "Thêm ảnh",
+        staticPhotos: "Ảnh của chúng mình",
+        startJourney: "Cùng ngắm kỷ niệm",
+        exitRide: "Quay lại",
+        wishPlaceholder: "Em ước điều gì?",
+        send: "Gửi điều ước",
+        clearPhotos: "Xóa ảnh",
       };
 
   const handleSendWish = (e: React.FormEvent) => {
