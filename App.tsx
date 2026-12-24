@@ -10,7 +10,7 @@ const App: React.FC = () => {
   useEffect(() => {
     document.title = isZh
       ? "给你的特别礼物，圣诞快乐！"
-      : "A Special Gift 4U, Merry Christmas!";
+      : "Một cây thông dành riêng cho em ❤️";
   }, [isZh]);
 
   return (
